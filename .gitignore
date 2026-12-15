@@ -1,0 +1,8 @@
+# Salidas que el notebook regenera en cada ejecución: se usan para la presentación, no se versionan
+salidas/*.png
+salidas/perfil_segmentos.csv
+
+# Base completa: se descarga de Kaggle, no se redistribuye
+telecom_churn_data.csv
+
+.ipynb_checkpoints/

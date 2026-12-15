@@ -1,0 +1,15 @@
+variable,descripcion,unidad,columnas_de_origen,uso
+mobile_number,identificador anonimizado de la línea,,mobile_number,identifica
+min_salientes,minutos de llamadas hechas al mes,min,total_og_mou,agrupa
+min_entrantes,minutos de llamadas recibidas al mes,min,total_ic_mou,agrupa
+pct_larga_distancia,parte de los minutos salientes que va a larga distancia nacional,%,std_og_mou / total_og_mou,agrupa
+datos_mb,"consumo de datos al mes, 2G más 3G",MB,vol_2g_mb + vol_3g_mb,agrupa
+num_recargas,número de recargas al mes,recargas,total_rech_num,agrupa
+min_roaming,"minutos en roaming al mes, hechos y recibidos",min,roam_og_mou + roam_ic_mou,agrupa
+recarga_mensual,recarga mensual de voz y datos,₹,total_rech_amt + total_rech_data × av_rech_amt_data,describe
+pct_recarga_datos,parte de la recarga mensual que se destina a datos,%,total_rech_data × av_rech_amt_data / recarga_mensual,describe
+monto_por_recarga,monto promedio de cada recarga,₹,total_rech_amt / total_rech_num,describe
+arpu,ingreso promedio mensual de la línea,₹,arpu,describe
+antiguedad_meses,antigüedad de la línea en la red,meses,aon / 30.4,describe
+fuga_sep,1 = sin uso y sin recarga en septiembre; 0 = siguió activa,0/1,"definición de la Unidad 2, columnas de septiembre",describe
+segmento,segmento asignado por K-means con k = 5,,resultado del agrupamiento,resultado
